@@ -1,0 +1,16 @@
+{
+  "name": "agent-skills",
+  "description": "Personal skills marketplace for Claude Code",
+  "owner": {
+    "name": "Alonza0314",
+    "email": "alonza.tu@gmail.com"
+  },
+  "plugins": [
+    {
+      "name": "agent-skills",
+      "description": "Personal skills library for Claude Code",
+      "version": "1.0.0",
+      "source": "./"
+    }
+  ]
+}
