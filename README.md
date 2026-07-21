@@ -7,6 +7,7 @@ Personal skills library for [Claude Code](https://claude.ai/code).
 | Skill | Description |
 |-------|-------------|
 | [integrate-skill](skills/integrate-skill/SKILL.md) | Loads all skills from this repo into `~/.claude/skills/` |
+| [postman-to-openapi](skills/postman-to-openapi/SKILL.md) | Converts/syncs a Postman collection export into an OpenAPI YAML spec |
 
 ## Quick Start
 
